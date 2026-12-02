@@ -7,7 +7,8 @@
 
 ## 从这个 GitHub 仓库使用
 
-- **Windows 安装包**：在 Linux 上执行 `bash packaging/build_windows.sh`，得到 `release/钢构图算-GTS-0.1.0-win64-setup.exe`，把这个文件拷到 Windows 上安装后运行。发布页是 <https://github.com/baizhengyong6-ui/ganggou-gts/releases/tag/v0.1.0>。v0.1.0 没有附上该 exe：Origin 草稿里的安装包约 74 MB，这次发布读不出这个文件。若提示缺少 `VCRUNTIME140.dll`，安装微软 Visual C++ 2015–2022 x64 运行库。
+- **Windows 安装包**：下载 <https://github.com/baizhengyong6-ui/ganggou-gts/releases/download/v0.1.0/-GTS-0.1.0-win64-setup.exe> （77,661,683 字节，SHA256 `ac3b9378ffc83adfb7293d3b64c36c649c9568a2353391b3f0a6cba67ae0934b`）。这是 `bash packaging/build_windows.sh` 打出的 NSIS 安装包。GitHub 资源名不能保留中文，所以下载文件名是 `-GTS-0.1.0-win64-setup.exe`，Release 上的标签仍是 `钢构图算-GTS-0.1.0-win64-setup.exe`。在 Windows 上运行该安装包。若提示缺少 `VCRUNTIME140.dll`，安装微软 Visual C++ 2015–2022 x64 运行库。
+- **Linux 目录包**：下载 <https://github.com/baizhengyong6-ui/ganggou-gts/releases/download/v0.1.0/-GTS-0.1.0-linux-x64.tar.gz> ，解压后运行 `ganggou/ganggou`。打包脚本是 `bash packaging/build_linux.sh`。同样因为资源名去掉了中文，下载文件名是 `-GTS-0.1.0-linux-x64.tar.gz`，标签是 `钢构图算-GTS-0.1.0-linux-x64.tar.gz`。
 - **从源码运行**：在仓库根目录执行 `bash run.sh`（Python 3.11 或 3.12）。
 - **示例图纸**：六个示例的 DXF 和 PDF 在 `release/self-check/`，说明见根目录 `自检报告.md`。
 
@@ -152,7 +153,10 @@ git push origin v0.1.0
    - 不需要上传 `release/self-check/`，那些 DXF 和 PDF 已经在仓库里。
 5. 发行说明可以粘贴 `CHANGELOG.md` 里 0.1.0 一节。
 
-仓库：https://github.com/baizhengyong6-ui/ganggou-gts 。标签 `v0.1.0` 已发布。Origin 草稿中的 Windows 安装包没能附到这次 Release（约 74 MB，发布环境无法从 Origin 读出该文件）。草稿里没有 `release/钢构图算-GTS-0.1.0-linux-x64.tar.gz`，所以也没有 Linux 包。
+仓库：https://github.com/baizhengyong6-ui/ganggou-gts 。标签 `v0.1.0` 已发布，并附有 Windows 安装包和 Linux 目录包：
+
+- Windows：https://github.com/baizhengyong6-ui/ganggou-gts/releases/download/v0.1.0/-GTS-0.1.0-win64-setup.exe
+- Linux：https://github.com/baizhengyong6-ui/ganggou-gts/releases/download/v0.1.0/-GTS-0.1.0-linux-x64.tar.gz
 
 ## 还没做到的事
 
