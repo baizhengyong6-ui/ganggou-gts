@@ -1,0 +1,120 @@
+{
+  "name": "单跨轻钢厂房",
+  "module": "workshop",
+  "ok": true,
+  "warnings": [],
+  "equilibrium_error": 5.008207998554948e-16,
+  "steel_t": 30.644,
+  "sheets": 8,
+  "sheet_entities": [
+    104,
+    101,
+    91,
+    58,
+    54,
+    68,
+    82,
+    143
+  ],
+  "members": [
+    {
+      "name": "边柱",
+      "section": "H(550~350)×220×6×10",
+      "N_kN": 77.49,
+      "M_kNm": 144.29,
+      "util": 0.89
+    },
+    {
+      "name": "刚架斜梁",
+      "section": "H(700~450)×160×6×8",
+      "N_kN": 28.04,
+      "M_kNm": -144.29,
+      "util": 0.942
+    },
+    {
+      "name": "柱间支撑",
+      "section": "φ140×4.5",
+      "N_kN": 74.56,
+      "M_kNm": 0.0,
+      "util": 0.93
+    },
+    {
+      "name": "屋面支撑",
+      "section": "φ180×6",
+      "N_kN": 49.9,
+      "M_kNm": 0.0,
+      "util": 0.882
+    }
+  ],
+  "reactions": [
+    {
+      "name": "A轴柱脚",
+      "Nmax_kN": 77.5,
+      "Hmax_kN": 21.9,
+      "Mmax_kNm": 0.0
+    },
+    {
+      "name": "B轴柱脚",
+      "Nmax_kN": 77.3,
+      "Hmax_kN": 21.9,
+      "Mmax_kNm": 0.0
+    }
+  ],
+  "loads": {
+    "T": 0.8589,
+    "alpha": 0.0212,
+    "alpha_max": 0.04,
+    "Tg": 0.4,
+    "beta": 1.274,
+    "Fek_kN": 1.3881,
+    "Geq_kN": 65.4721,
+    "mu_r": 1.0,
+    "mus_roof": -0.6,
+    "trib_m": 6.0,
+    "gamma0": 1.0
+  },
+  "dxf": [
+    {
+      "file": "结施-01_柱网布置图.dxf",
+      "entities": 154,
+      "bytes": 38598
+    },
+    {
+      "file": "结施-02_屋面结构布置图.dxf",
+      "entities": 101,
+      "bytes": 30217
+    },
+    {
+      "file": "结施-03_纵墙结构布置图.dxf",
+      "entities": 141,
+      "bytes": 36186
+    },
+    {
+      "file": "结施-04_山墙结构布置图.dxf",
+      "entities": 58,
+      "bytes": 24971
+    },
+    {
+      "file": "结施-05_刚架立面图.dxf",
+      "entities": 64,
+      "bytes": 26672
+    },
+    {
+      "file": "结施-06_横剖面图.dxf",
+      "entities": 438,
+      "bytes": 84166
+    },
+    {
+      "file": "结施-07_节点详图.dxf",
+      "entities": 134,
+      "bytes": 36509
+    },
+    {
+      "file": "结施-08_材料表及设计说明.dxf",
+      "entities": 143,
+      "bytes": 37610
+    }
+  ],
+  "drawing_pdf": 84009,
+  "report_pdf": 81422
+}

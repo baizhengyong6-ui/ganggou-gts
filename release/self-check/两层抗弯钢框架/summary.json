@@ -1,0 +1,142 @@
+{
+  "name": "两层抗弯钢框架",
+  "module": "frame",
+  "ok": true,
+  "warnings": [],
+  "equilibrium_error": 2.2807100587242893e-16,
+  "steel_t": 7.579,
+  "sheets": 6,
+  "sheet_entities": [
+    72,
+    57,
+    59,
+    58,
+    48,
+    114
+  ],
+  "members": [
+    {
+      "name": "第1层柱",
+      "section": "H300×180×6×8",
+      "N_kN": 520.29,
+      "M_kNm": 0.0,
+      "util": 0.879
+    },
+    {
+      "name": "第2层柱",
+      "section": "H300×160×6×8",
+      "N_kN": 83.66,
+      "M_kNm": 64.48,
+      "util": 0.816
+    },
+    {
+      "name": "X向1层梁",
+      "section": "H450×160×6×8",
+      "N_kN": -16.82,
+      "M_kNm": -172.7,
+      "util": 0.935
+    },
+    {
+      "name": "X向2层梁",
+      "section": "H300×160×6×8",
+      "N_kN": 34.36,
+      "M_kNm": -100.48,
+      "util": 0.932
+    },
+    {
+      "name": "Y向1层梁",
+      "section": "H450×160×6×8",
+      "N_kN": -16.82,
+      "M_kNm": -172.7,
+      "util": 0.935
+    },
+    {
+      "name": "Y向2层梁",
+      "section": "H300×160×6×8",
+      "N_kN": 34.36,
+      "M_kNm": -100.48,
+      "util": 0.932
+    }
+  ],
+  "reactions": [
+    {
+      "name": "X向1轴",
+      "Nmax_kN": 225.9,
+      "Hmax_kN": 19.5,
+      "Mmax_kNm": 33.4
+    },
+    {
+      "name": "X向2轴",
+      "Nmax_kN": 520.3,
+      "Hmax_kN": 13.4,
+      "Mmax_kNm": 26.0
+    },
+    {
+      "name": "X向3轴",
+      "Nmax_kN": 225.9,
+      "Hmax_kN": 19.5,
+      "Mmax_kNm": 33.4
+    },
+    {
+      "name": "Y向1轴",
+      "Nmax_kN": 225.9,
+      "Hmax_kN": 19.5,
+      "Mmax_kNm": 33.4
+    },
+    {
+      "name": "Y向2轴",
+      "Nmax_kN": 520.3,
+      "Hmax_kN": 13.4,
+      "Mmax_kNm": 26.0
+    },
+    {
+      "name": "Y向3轴",
+      "Nmax_kN": 225.9,
+      "Hmax_kN": 19.5,
+      "Mmax_kNm": 33.4
+    }
+  ],
+  "loads": {
+    "T_x": 0.6469,
+    "T_y": 0.6469,
+    "alpha_x": 0.055,
+    "alpha_y": 0.055,
+    "Fek_x": 27.5618,
+    "Fek_y": 27.5618,
+    "beta_x": 1.1786
+  },
+  "dxf": [
+    {
+      "file": "结施-01_基础柱网平面.dxf",
+      "entities": 87,
+      "bytes": 29597
+    },
+    {
+      "file": "结施-02_标准层结构平面.dxf",
+      "entities": 57,
+      "bytes": 25226
+    },
+    {
+      "file": "结施-03_横向框架立面.dxf",
+      "entities": 64,
+      "bytes": 25700
+    },
+    {
+      "file": "结施-04_纵向框架立面.dxf",
+      "entities": 58,
+      "bytes": 24881
+    },
+    {
+      "file": "结施-05_梁柱节点详图.dxf",
+      "entities": 48,
+      "bytes": 23923
+    },
+    {
+      "file": "结施-06_材料表及设计说明.dxf",
+      "entities": 114,
+      "bytes": 33238
+    }
+  ],
+  "drawing_pdf": 52123,
+  "report_pdf": 58292
+}

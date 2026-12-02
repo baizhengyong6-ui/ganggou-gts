@@ -1,0 +1,140 @@
+{
+  "name": "双跨带吊车厂房",
+  "module": "workshop",
+  "ok": true,
+  "warnings": [],
+  "equilibrium_error": -1.901235418784498e-16,
+  "steel_t": 118.196,
+  "sheets": 8,
+  "sheet_entities": [
+    145,
+    152,
+    110,
+    70,
+    62,
+    93,
+    84,
+    161
+  ],
+  "members": [
+    {
+      "name": "边柱",
+      "section": "H(800~500)×250×6×12",
+      "N_kN": 334.49,
+      "M_kNm": 207.8,
+      "util": 0.886
+    },
+    {
+      "name": "中柱",
+      "section": "H(800~500)×250×6×12",
+      "N_kN": 180.08,
+      "M_kNm": -139.15,
+      "util": 0.886
+    },
+    {
+      "name": "刚架斜梁",
+      "section": "H(950~600)×180×8×8",
+      "N_kN": 34.44,
+      "M_kNm": -311.68,
+      "util": 0.805
+    },
+    {
+      "name": "柱间支撑",
+      "section": "φ219×6",
+      "N_kN": 235.72,
+      "M_kNm": 0.0,
+      "util": 0.764
+    },
+    {
+      "name": "屋面支撑",
+      "section": "φ219×6",
+      "N_kN": 198.4,
+      "M_kNm": 0.0,
+      "util": 0.806
+    },
+    {
+      "name": "吊车梁",
+      "section": "H550×160×6×8",
+      "N_kN": 0.0,
+      "M_kNm": 204.79,
+      "util": 0.965
+    }
+  ],
+  "reactions": [
+    {
+      "name": "A轴柱脚",
+      "Nmax_kN": 334.5,
+      "Hmax_kN": 38.6,
+      "Mmax_kNm": 0.0
+    },
+    {
+      "name": "B轴柱脚",
+      "Nmax_kN": 180.1,
+      "Hmax_kN": 15.5,
+      "Mmax_kNm": 0.0
+    },
+    {
+      "name": "C轴柱脚",
+      "Nmax_kN": 215.2,
+      "Hmax_kN": 37.6,
+      "Mmax_kNm": 0.0
+    }
+  ],
+  "loads": {
+    "T": 1.3801,
+    "alpha": 0.0306,
+    "alpha_max": 0.08,
+    "Tg": 0.45,
+    "beta": 1.5085,
+    "Fek_kN": 11.807,
+    "Geq_kN": 386.3024,
+    "mu_r": 1.0,
+    "mus_roof": -0.6,
+    "trib_m": 6.0,
+    "gamma0": 1.0
+  },
+  "dxf": [
+    {
+      "file": "结施-01_柱网布置图.dxf",
+      "entities": 220,
+      "bytes": 47509
+    },
+    {
+      "file": "结施-02_屋面结构布置图.dxf",
+      "entities": 152,
+      "bytes": 35906
+    },
+    {
+      "file": "结施-03_纵墙结构布置图.dxf",
+      "entities": 180,
+      "bytes": 40939
+    },
+    {
+      "file": "结施-04_山墙结构布置图.dxf",
+      "entities": 70,
+      "bytes": 26595
+    },
+    {
+      "file": "结施-05_刚架立面图.dxf",
+      "entities": 77,
+      "bytes": 28399
+    },
+    {
+      "file": "结施-06_横剖面图.dxf",
+      "entities": 436,
+      "bytes": 86506
+    },
+    {
+      "file": "结施-07_节点详图.dxf",
+      "entities": 136,
+      "bytes": 36718
+    },
+    {
+      "file": "结施-08_材料表及设计说明.dxf",
+      "entities": 161,
+      "bytes": 40181
+    }
+  ],
+  "drawing_pdf": 87821,
+  "report_pdf": 84978
+}

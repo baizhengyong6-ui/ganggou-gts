@@ -1,0 +1,5 @@
+文泉驿微米黑 wqy-microhei.ttc
+Copyright 2008-2009 The WenQuanYi Project Board of Trustees
+and copyright holders of the source fonts (Droid, Ume).
+Licensed under the Apache License 2.0 or GPL-3 with the font exception.
+Used to embed Simplified Chinese and Latin glyphs in PDF output.

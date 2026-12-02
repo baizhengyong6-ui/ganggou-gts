@@ -1,0 +1,107 @@
+{
+  "name": "管道栈桥",
+  "module": "trestle",
+  "ok": true,
+  "warnings": [],
+  "equilibrium_error": -0.0,
+  "steel_t": 7.471,
+  "sheets": 5,
+  "sheet_entities": [
+    61,
+    62,
+    49,
+    52,
+    95
+  ],
+  "members": [
+    {
+      "name": "纵梁",
+      "section": "H450×160×6×8",
+      "N_kN": 0.0,
+      "M_kNm": -123.68,
+      "util": 0.862
+    },
+    {
+      "name": "支架柱",
+      "section": "H400×220×6×10",
+      "N_kN": 169.94,
+      "M_kNm": -110.68,
+      "util": 0.97
+    },
+    {
+      "name": "支架横梁",
+      "section": "H350×160×6×8",
+      "N_kN": 10.61,
+      "M_kNm": -110.36,
+      "util": 0.973
+    },
+    {
+      "name": "纵向支撑",
+      "section": "φ219×6",
+      "N_kN": 43.99,
+      "M_kNm": 0.0,
+      "util": 0.89
+    }
+  ],
+  "reactions": [
+    {
+      "name": "墩1",
+      "Nmax_kN": 82.5,
+      "Hmax_kN": 0.0,
+      "Mmax_kNm": 0.0
+    },
+    {
+      "name": "墩2",
+      "Nmax_kN": 226.7,
+      "Hmax_kN": 0.0,
+      "Mmax_kNm": 0.0
+    },
+    {
+      "name": "墩3",
+      "Nmax_kN": 226.7,
+      "Hmax_kN": 0.0,
+      "Mmax_kNm": 0.0
+    },
+    {
+      "name": "墩4",
+      "Nmax_kN": 82.5,
+      "Hmax_kN": 0.0,
+      "Mmax_kNm": 0.0
+    }
+  ],
+  "loads": {
+    "Fek": 4.8869,
+    "alpha": 0.0428,
+    "T": 0.3816,
+    "V_long": 39.3427
+  },
+  "dxf": [
+    {
+      "file": "结施-01_栈桥平面布置图.dxf",
+      "entities": 81,
+      "bytes": 28240
+    },
+    {
+      "file": "结施-02_栈桥纵立面图.dxf",
+      "entities": 67,
+      "bytes": 26033
+    },
+    {
+      "file": "结施-03_支架横剖面.dxf",
+      "entities": 54,
+      "bytes": 24552
+    },
+    {
+      "file": "结施-04_支座节点图.dxf",
+      "entities": 119,
+      "bytes": 34707
+    },
+    {
+      "file": "结施-05_材料表及设计说明.dxf",
+      "entities": 95,
+      "bytes": 30445
+    }
+  ],
+  "drawing_pdf": 49234,
+  "report_pdf": 55897
+}

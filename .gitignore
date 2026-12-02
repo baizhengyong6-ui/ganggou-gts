@@ -1,0 +1,15 @@
+.venv
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+release/win-stage/
+release/wheels-win/
+*.spec
+!packaging/*.spec
+
+# Windows 安装包放到 GitHub Release，不进 git。
+release/*-win64-setup.exe

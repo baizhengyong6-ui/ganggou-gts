@@ -1,0 +1,211 @@
+{
+  "name": "三层支撑钢框架",
+  "module": "frame",
+  "ok": true,
+  "warnings": [],
+  "equilibrium_error": 0.006112043828989701,
+  "steel_t": 32.025,
+  "sheets": 6,
+  "sheet_entities": [
+    79,
+    63,
+    75,
+    69,
+    51,
+    195
+  ],
+  "members": [
+    {
+      "name": "第1层柱",
+      "section": "H300×250×6×12",
+      "N_kN": 1268.71,
+      "M_kNm": -6.57,
+      "util": 0.916
+    },
+    {
+      "name": "第2层柱",
+      "section": "H350×200×6×10",
+      "N_kN": 359.12,
+      "M_kNm": -110.89,
+      "util": 0.937
+    },
+    {
+      "name": "第3层柱",
+      "section": "H400×180×6×8",
+      "N_kN": 131.64,
+      "M_kNm": 122.95,
+      "util": 0.931
+    },
+    {
+      "name": "X向1层梁",
+      "section": "H700×160×6×8",
+      "N_kN": -108.05,
+      "M_kNm": -317.81,
+      "util": 0.99
+    },
+    {
+      "name": "X向2层梁",
+      "section": "H700×160×6×8",
+      "N_kN": -49.6,
+      "M_kNm": -310.08,
+      "util": 0.966
+    },
+    {
+      "name": "X向3层梁",
+      "section": "H500×160×6×8",
+      "N_kN": 45.25,
+      "M_kNm": -185.12,
+      "util": 0.956
+    },
+    {
+      "name": "Y向1层梁",
+      "section": "H650×180×6×8",
+      "N_kN": -105.8,
+      "M_kNm": -330.46,
+      "util": 0.979
+    },
+    {
+      "name": "Y向2层梁",
+      "section": "H700×160×6×8",
+      "N_kN": -45.67,
+      "M_kNm": -313.27,
+      "util": 0.976
+    },
+    {
+      "name": "Y向3层梁",
+      "section": "H500×160×6×8",
+      "N_kN": 49.55,
+      "M_kNm": -189.04,
+      "util": 0.982
+    },
+    {
+      "name": "X向第1层支撑",
+      "section": "φ180×6",
+      "N_kN": 170.54,
+      "M_kNm": -9.68,
+      "util": 0.776
+    },
+    {
+      "name": "Y向第1层支撑",
+      "section": "φ159×6",
+      "N_kN": 128.26,
+      "M_kNm": -8.51,
+      "util": 0.885
+    },
+    {
+      "name": "X向第2层支撑",
+      "section": "φ159×6",
+      "N_kN": 115.65,
+      "M_kNm": -8.37,
+      "util": 0.78
+    },
+    {
+      "name": "Y向第2层支撑",
+      "section": "φ159×6",
+      "N_kN": 34.6,
+      "M_kNm": 0.0,
+      "util": 0.743
+    },
+    {
+      "name": "X向第3层支撑",
+      "section": "φ159×6",
+      "N_kN": 31.87,
+      "M_kNm": 0.0,
+      "util": 0.743
+    },
+    {
+      "name": "Y向第3层支撑",
+      "section": "φ140×4.5",
+      "N_kN": 24.83,
+      "M_kNm": 0.0,
+      "util": 0.84
+    }
+  ],
+  "reactions": [
+    {
+      "name": "X向1轴",
+      "Nmax_kN": 588.6,
+      "Hmax_kN": 90.6,
+      "Mmax_kNm": 35.5
+    },
+    {
+      "name": "X向2轴",
+      "Nmax_kN": 1249.2,
+      "Hmax_kN": 69.1,
+      "Mmax_kNm": 11.5
+    },
+    {
+      "name": "X向3轴",
+      "Nmax_kN": 1261.6,
+      "Hmax_kN": 2.8,
+      "Mmax_kNm": 7.6
+    },
+    {
+      "name": "X向4轴",
+      "Nmax_kN": 580.4,
+      "Hmax_kN": 30.9,
+      "Mmax_kNm": 43.6
+    },
+    {
+      "name": "Y向1轴",
+      "Nmax_kN": 581.7,
+      "Hmax_kN": 84.2,
+      "Mmax_kNm": 35.5
+    },
+    {
+      "name": "Y向2轴",
+      "Nmax_kN": 1296.0,
+      "Hmax_kN": 65.9,
+      "Mmax_kNm": 9.7
+    },
+    {
+      "name": "Y向3轴",
+      "Nmax_kN": 578.5,
+      "Hmax_kN": 30.5,
+      "Mmax_kNm": 42.8
+    }
+  ],
+  "loads": {
+    "T_x": 0.3614,
+    "T_y": 0.3099,
+    "alpha_x": 0.0856,
+    "alpha_y": 0.0856,
+    "Fek_x": 162.3647,
+    "Fek_y": 108.3843,
+    "beta_x": 1.0501
+  },
+  "dxf": [
+    {
+      "file": "结施-01_基础柱网平面.dxf",
+      "entities": 99,
+      "bytes": 30670
+    },
+    {
+      "file": "结施-02_标准层结构平面.dxf",
+      "entities": 63,
+      "bytes": 26047
+    },
+    {
+      "file": "结施-03_横向框架立面.dxf",
+      "entities": 80,
+      "bytes": 28041
+    },
+    {
+      "file": "结施-04_纵向框架立面.dxf",
+      "entities": 69,
+      "bytes": 26573
+    },
+    {
+      "file": "结施-05_梁柱节点详图.dxf",
+      "entities": 51,
+      "bytes": 24400
+    },
+    {
+      "file": "结施-06_材料表及设计说明.dxf",
+      "entities": 195,
+      "bytes": 44672
+    }
+  ],
+  "drawing_pdf": 54088,
+  "report_pdf": 61300
+}

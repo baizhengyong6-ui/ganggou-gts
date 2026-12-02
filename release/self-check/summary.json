@@ -1,0 +1,832 @@
+{
+  "failures": [],
+  "projects": [
+    {
+      "name": "单跨轻钢厂房",
+      "module": "workshop",
+      "ok": true,
+      "warnings": [],
+      "equilibrium_error": 5.008207998554948e-16,
+      "steel_t": 30.644,
+      "sheets": 8,
+      "sheet_entities": [
+        104,
+        101,
+        91,
+        58,
+        54,
+        68,
+        82,
+        143
+      ],
+      "members": [
+        {
+          "name": "边柱",
+          "section": "H(550~350)×220×6×10",
+          "N_kN": 77.49,
+          "M_kNm": 144.29,
+          "util": 0.89
+        },
+        {
+          "name": "刚架斜梁",
+          "section": "H(700~450)×160×6×8",
+          "N_kN": 28.04,
+          "M_kNm": -144.29,
+          "util": 0.942
+        },
+        {
+          "name": "柱间支撑",
+          "section": "φ140×4.5",
+          "N_kN": 74.56,
+          "M_kNm": 0.0,
+          "util": 0.93
+        },
+        {
+          "name": "屋面支撑",
+          "section": "φ180×6",
+          "N_kN": 49.9,
+          "M_kNm": 0.0,
+          "util": 0.882
+        }
+      ],
+      "reactions": [
+        {
+          "name": "A轴柱脚",
+          "Nmax_kN": 77.5,
+          "Hmax_kN": 21.9,
+          "Mmax_kNm": 0.0
+        },
+        {
+          "name": "B轴柱脚",
+          "Nmax_kN": 77.3,
+          "Hmax_kN": 21.9,
+          "Mmax_kNm": 0.0
+        }
+      ],
+      "loads": {
+        "T": 0.8589,
+        "alpha": 0.0212,
+        "alpha_max": 0.04,
+        "Tg": 0.4,
+        "beta": 1.274,
+        "Fek_kN": 1.3881,
+        "Geq_kN": 65.4721,
+        "mu_r": 1.0,
+        "mus_roof": -0.6,
+        "trib_m": 6.0,
+        "gamma0": 1.0
+      },
+      "dxf": [
+        {
+          "file": "结施-01_柱网布置图.dxf",
+          "entities": 154,
+          "bytes": 38598
+        },
+        {
+          "file": "结施-02_屋面结构布置图.dxf",
+          "entities": 101,
+          "bytes": 30217
+        },
+        {
+          "file": "结施-03_纵墙结构布置图.dxf",
+          "entities": 141,
+          "bytes": 36186
+        },
+        {
+          "file": "结施-04_山墙结构布置图.dxf",
+          "entities": 58,
+          "bytes": 24971
+        },
+        {
+          "file": "结施-05_刚架立面图.dxf",
+          "entities": 64,
+          "bytes": 26672
+        },
+        {
+          "file": "结施-06_横剖面图.dxf",
+          "entities": 438,
+          "bytes": 84166
+        },
+        {
+          "file": "结施-07_节点详图.dxf",
+          "entities": 134,
+          "bytes": 36509
+        },
+        {
+          "file": "结施-08_材料表及设计说明.dxf",
+          "entities": 143,
+          "bytes": 37610
+        }
+      ],
+      "drawing_pdf": 84009,
+      "report_pdf": 81422
+    },
+    {
+      "name": "双跨带吊车厂房",
+      "module": "workshop",
+      "ok": true,
+      "warnings": [],
+      "equilibrium_error": -1.901235418784498e-16,
+      "steel_t": 118.196,
+      "sheets": 8,
+      "sheet_entities": [
+        145,
+        152,
+        110,
+        70,
+        62,
+        93,
+        84,
+        161
+      ],
+      "members": [
+        {
+          "name": "边柱",
+          "section": "H(800~500)×250×6×12",
+          "N_kN": 334.49,
+          "M_kNm": 207.8,
+          "util": 0.886
+        },
+        {
+          "name": "中柱",
+          "section": "H(800~500)×250×6×12",
+          "N_kN": 180.08,
+          "M_kNm": -139.15,
+          "util": 0.886
+        },
+        {
+          "name": "刚架斜梁",
+          "section": "H(950~600)×180×8×8",
+          "N_kN": 34.44,
+          "M_kNm": -311.68,
+          "util": 0.805
+        },
+        {
+          "name": "柱间支撑",
+          "section": "φ219×6",
+          "N_kN": 235.72,
+          "M_kNm": 0.0,
+          "util": 0.764
+        },
+        {
+          "name": "屋面支撑",
+          "section": "φ219×6",
+          "N_kN": 198.4,
+          "M_kNm": 0.0,
+          "util": 0.806
+        },
+        {
+          "name": "吊车梁",
+          "section": "H550×160×6×8",
+          "N_kN": 0.0,
+          "M_kNm": 204.79,
+          "util": 0.965
+        }
+      ],
+      "reactions": [
+        {
+          "name": "A轴柱脚",
+          "Nmax_kN": 334.5,
+          "Hmax_kN": 38.6,
+          "Mmax_kNm": 0.0
+        },
+        {
+          "name": "B轴柱脚",
+          "Nmax_kN": 180.1,
+          "Hmax_kN": 15.5,
+          "Mmax_kNm": 0.0
+        },
+        {
+          "name": "C轴柱脚",
+          "Nmax_kN": 215.2,
+          "Hmax_kN": 37.6,
+          "Mmax_kNm": 0.0
+        }
+      ],
+      "loads": {
+        "T": 1.3801,
+        "alpha": 0.0306,
+        "alpha_max": 0.08,
+        "Tg": 0.45,
+        "beta": 1.5085,
+        "Fek_kN": 11.807,
+        "Geq_kN": 386.3024,
+        "mu_r": 1.0,
+        "mus_roof": -0.6,
+        "trib_m": 6.0,
+        "gamma0": 1.0
+      },
+      "dxf": [
+        {
+          "file": "结施-01_柱网布置图.dxf",
+          "entities": 220,
+          "bytes": 47509
+        },
+        {
+          "file": "结施-02_屋面结构布置图.dxf",
+          "entities": 152,
+          "bytes": 35906
+        },
+        {
+          "file": "结施-03_纵墙结构布置图.dxf",
+          "entities": 180,
+          "bytes": 40939
+        },
+        {
+          "file": "结施-04_山墙结构布置图.dxf",
+          "entities": 70,
+          "bytes": 26595
+        },
+        {
+          "file": "结施-05_刚架立面图.dxf",
+          "entities": 77,
+          "bytes": 28399
+        },
+        {
+          "file": "结施-06_横剖面图.dxf",
+          "entities": 436,
+          "bytes": 86506
+        },
+        {
+          "file": "结施-07_节点详图.dxf",
+          "entities": 136,
+          "bytes": 36718
+        },
+        {
+          "file": "结施-08_材料表及设计说明.dxf",
+          "entities": 161,
+          "bytes": 40181
+        }
+      ],
+      "drawing_pdf": 87821,
+      "report_pdf": 84978
+    },
+    {
+      "name": "三层支撑钢框架",
+      "module": "frame",
+      "ok": true,
+      "warnings": [],
+      "equilibrium_error": 0.006112043828989701,
+      "steel_t": 32.025,
+      "sheets": 6,
+      "sheet_entities": [
+        79,
+        63,
+        75,
+        69,
+        51,
+        195
+      ],
+      "members": [
+        {
+          "name": "第1层柱",
+          "section": "H300×250×6×12",
+          "N_kN": 1268.71,
+          "M_kNm": -6.57,
+          "util": 0.916
+        },
+        {
+          "name": "第2层柱",
+          "section": "H350×200×6×10",
+          "N_kN": 359.12,
+          "M_kNm": -110.89,
+          "util": 0.937
+        },
+        {
+          "name": "第3层柱",
+          "section": "H400×180×6×8",
+          "N_kN": 131.64,
+          "M_kNm": 122.95,
+          "util": 0.931
+        },
+        {
+          "name": "X向1层梁",
+          "section": "H700×160×6×8",
+          "N_kN": -108.05,
+          "M_kNm": -317.81,
+          "util": 0.99
+        },
+        {
+          "name": "X向2层梁",
+          "section": "H700×160×6×8",
+          "N_kN": -49.6,
+          "M_kNm": -310.08,
+          "util": 0.966
+        },
+        {
+          "name": "X向3层梁",
+          "section": "H500×160×6×8",
+          "N_kN": 45.25,
+          "M_kNm": -185.12,
+          "util": 0.956
+        },
+        {
+          "name": "Y向1层梁",
+          "section": "H650×180×6×8",
+          "N_kN": -105.8,
+          "M_kNm": -330.46,
+          "util": 0.979
+        },
+        {
+          "name": "Y向2层梁",
+          "section": "H700×160×6×8",
+          "N_kN": -45.67,
+          "M_kNm": -313.27,
+          "util": 0.976
+        },
+        {
+          "name": "Y向3层梁",
+          "section": "H500×160×6×8",
+          "N_kN": 49.55,
+          "M_kNm": -189.04,
+          "util": 0.982
+        },
+        {
+          "name": "X向第1层支撑",
+          "section": "φ180×6",
+          "N_kN": 170.54,
+          "M_kNm": -9.68,
+          "util": 0.776
+        },
+        {
+          "name": "Y向第1层支撑",
+          "section": "φ159×6",
+          "N_kN": 128.26,
+          "M_kNm": -8.51,
+          "util": 0.885
+        },
+        {
+          "name": "X向第2层支撑",
+          "section": "φ159×6",
+          "N_kN": 115.65,
+          "M_kNm": -8.37,
+          "util": 0.78
+        },
+        {
+          "name": "Y向第2层支撑",
+          "section": "φ159×6",
+          "N_kN": 34.6,
+          "M_kNm": 0.0,
+          "util": 0.743
+        },
+        {
+          "name": "X向第3层支撑",
+          "section": "φ159×6",
+          "N_kN": 31.87,
+          "M_kNm": 0.0,
+          "util": 0.743
+        },
+        {
+          "name": "Y向第3层支撑",
+          "section": "φ140×4.5",
+          "N_kN": 24.83,
+          "M_kNm": 0.0,
+          "util": 0.84
+        }
+      ],
+      "reactions": [
+        {
+          "name": "X向1轴",
+          "Nmax_kN": 588.6,
+          "Hmax_kN": 90.6,
+          "Mmax_kNm": 35.5
+        },
+        {
+          "name": "X向2轴",
+          "Nmax_kN": 1249.2,
+          "Hmax_kN": 69.1,
+          "Mmax_kNm": 11.5
+        },
+        {
+          "name": "X向3轴",
+          "Nmax_kN": 1261.6,
+          "Hmax_kN": 2.8,
+          "Mmax_kNm": 7.6
+        },
+        {
+          "name": "X向4轴",
+          "Nmax_kN": 580.4,
+          "Hmax_kN": 30.9,
+          "Mmax_kNm": 43.6
+        },
+        {
+          "name": "Y向1轴",
+          "Nmax_kN": 581.7,
+          "Hmax_kN": 84.2,
+          "Mmax_kNm": 35.5
+        },
+        {
+          "name": "Y向2轴",
+          "Nmax_kN": 1296.0,
+          "Hmax_kN": 65.9,
+          "Mmax_kNm": 9.7
+        },
+        {
+          "name": "Y向3轴",
+          "Nmax_kN": 578.5,
+          "Hmax_kN": 30.5,
+          "Mmax_kNm": 42.8
+        }
+      ],
+      "loads": {
+        "T_x": 0.3614,
+        "T_y": 0.3099,
+        "alpha_x": 0.0856,
+        "alpha_y": 0.0856,
+        "Fek_x": 162.3647,
+        "Fek_y": 108.3843,
+        "beta_x": 1.0501
+      },
+      "dxf": [
+        {
+          "file": "结施-01_基础柱网平面.dxf",
+          "entities": 99,
+          "bytes": 30670
+        },
+        {
+          "file": "结施-02_标准层结构平面.dxf",
+          "entities": 63,
+          "bytes": 26047
+        },
+        {
+          "file": "结施-03_横向框架立面.dxf",
+          "entities": 80,
+          "bytes": 28041
+        },
+        {
+          "file": "结施-04_纵向框架立面.dxf",
+          "entities": 69,
+          "bytes": 26573
+        },
+        {
+          "file": "结施-05_梁柱节点详图.dxf",
+          "entities": 51,
+          "bytes": 24400
+        },
+        {
+          "file": "结施-06_材料表及设计说明.dxf",
+          "entities": 195,
+          "bytes": 44672
+        }
+      ],
+      "drawing_pdf": 54088,
+      "report_pdf": 61300
+    },
+    {
+      "name": "两层抗弯钢框架",
+      "module": "frame",
+      "ok": true,
+      "warnings": [],
+      "equilibrium_error": 2.2807100587242893e-16,
+      "steel_t": 7.579,
+      "sheets": 6,
+      "sheet_entities": [
+        72,
+        57,
+        59,
+        58,
+        48,
+        114
+      ],
+      "members": [
+        {
+          "name": "第1层柱",
+          "section": "H300×180×6×8",
+          "N_kN": 520.29,
+          "M_kNm": 0.0,
+          "util": 0.879
+        },
+        {
+          "name": "第2层柱",
+          "section": "H300×160×6×8",
+          "N_kN": 83.66,
+          "M_kNm": 64.48,
+          "util": 0.816
+        },
+        {
+          "name": "X向1层梁",
+          "section": "H450×160×6×8",
+          "N_kN": -16.82,
+          "M_kNm": -172.7,
+          "util": 0.935
+        },
+        {
+          "name": "X向2层梁",
+          "section": "H300×160×6×8",
+          "N_kN": 34.36,
+          "M_kNm": -100.48,
+          "util": 0.932
+        },
+        {
+          "name": "Y向1层梁",
+          "section": "H450×160×6×8",
+          "N_kN": -16.82,
+          "M_kNm": -172.7,
+          "util": 0.935
+        },
+        {
+          "name": "Y向2层梁",
+          "section": "H300×160×6×8",
+          "N_kN": 34.36,
+          "M_kNm": -100.48,
+          "util": 0.932
+        }
+      ],
+      "reactions": [
+        {
+          "name": "X向1轴",
+          "Nmax_kN": 225.9,
+          "Hmax_kN": 19.5,
+          "Mmax_kNm": 33.4
+        },
+        {
+          "name": "X向2轴",
+          "Nmax_kN": 520.3,
+          "Hmax_kN": 13.4,
+          "Mmax_kNm": 26.0
+        },
+        {
+          "name": "X向3轴",
+          "Nmax_kN": 225.9,
+          "Hmax_kN": 19.5,
+          "Mmax_kNm": 33.4
+        },
+        {
+          "name": "Y向1轴",
+          "Nmax_kN": 225.9,
+          "Hmax_kN": 19.5,
+          "Mmax_kNm": 33.4
+        },
+        {
+          "name": "Y向2轴",
+          "Nmax_kN": 520.3,
+          "Hmax_kN": 13.4,
+          "Mmax_kNm": 26.0
+        },
+        {
+          "name": "Y向3轴",
+          "Nmax_kN": 225.9,
+          "Hmax_kN": 19.5,
+          "Mmax_kNm": 33.4
+        }
+      ],
+      "loads": {
+        "T_x": 0.6469,
+        "T_y": 0.6469,
+        "alpha_x": 0.055,
+        "alpha_y": 0.055,
+        "Fek_x": 27.5618,
+        "Fek_y": 27.5618,
+        "beta_x": 1.1786
+      },
+      "dxf": [
+        {
+          "file": "结施-01_基础柱网平面.dxf",
+          "entities": 87,
+          "bytes": 29597
+        },
+        {
+          "file": "结施-02_标准层结构平面.dxf",
+          "entities": 57,
+          "bytes": 25226
+        },
+        {
+          "file": "结施-03_横向框架立面.dxf",
+          "entities": 64,
+          "bytes": 25700
+        },
+        {
+          "file": "结施-04_纵向框架立面.dxf",
+          "entities": 58,
+          "bytes": 24881
+        },
+        {
+          "file": "结施-05_梁柱节点详图.dxf",
+          "entities": 48,
+          "bytes": 23923
+        },
+        {
+          "file": "结施-06_材料表及设计说明.dxf",
+          "entities": 114,
+          "bytes": 33238
+        }
+      ],
+      "drawing_pdf": 52123,
+      "report_pdf": 58292
+    },
+    {
+      "name": "输送机栈桥",
+      "module": "trestle",
+      "ok": true,
+      "warnings": [],
+      "equilibrium_error": -0.0,
+      "steel_t": 23.906,
+      "sheets": 5,
+      "sheet_entities": [
+        62,
+        62,
+        51,
+        52,
+        104
+      ],
+      "members": [
+        {
+          "name": "纵梁",
+          "section": "H950×180×8×8",
+          "N_kN": 0.0,
+          "M_kNm": -528.08,
+          "util": 0.87
+        },
+        {
+          "name": "支架柱",
+          "section": "H600×320×6×14",
+          "N_kN": 458.29,
+          "M_kNm": 400.35,
+          "util": 0.993
+        },
+        {
+          "name": "支架横梁",
+          "section": "H750×160×6×8",
+          "N_kN": 30.6,
+          "M_kNm": 402.16,
+          "util": 0.957
+        },
+        {
+          "name": "纵向支撑",
+          "section": "φ299×8",
+          "N_kN": 122.46,
+          "M_kNm": 0.0,
+          "util": 0.957
+        }
+      ],
+      "reactions": [
+        {
+          "name": "墩1",
+          "Nmax_kN": 234.7,
+          "Hmax_kN": 0.0,
+          "Mmax_kNm": 0.0
+        },
+        {
+          "name": "墩2",
+          "Nmax_kN": 645.4,
+          "Hmax_kN": 0.0,
+          "Mmax_kNm": 0.0
+        },
+        {
+          "name": "墩3",
+          "Nmax_kN": 645.4,
+          "Hmax_kN": 0.0,
+          "Mmax_kNm": 0.0
+        },
+        {
+          "name": "墩4",
+          "Nmax_kN": 234.7,
+          "Hmax_kN": 0.0,
+          "Mmax_kNm": 0.0
+        }
+      ],
+      "loads": {
+        "Fek": 23.6841,
+        "alpha": 0.0767,
+        "T": 0.4507,
+        "V_long": 99.4733
+      },
+      "dxf": [
+        {
+          "file": "结施-01_栈桥平面布置图.dxf",
+          "entities": 82,
+          "bytes": 28316
+        },
+        {
+          "file": "结施-02_栈桥纵立面图.dxf",
+          "entities": 67,
+          "bytes": 26147
+        },
+        {
+          "file": "结施-03_支架横剖面.dxf",
+          "entities": 56,
+          "bytes": 24758
+        },
+        {
+          "file": "结施-04_支座节点图.dxf",
+          "entities": 119,
+          "bytes": 34707
+        },
+        {
+          "file": "结施-05_材料表及设计说明.dxf",
+          "entities": 104,
+          "bytes": 31711
+        }
+      ],
+      "drawing_pdf": 49885,
+      "report_pdf": 56852
+    },
+    {
+      "name": "管道栈桥",
+      "module": "trestle",
+      "ok": true,
+      "warnings": [],
+      "equilibrium_error": -0.0,
+      "steel_t": 7.471,
+      "sheets": 5,
+      "sheet_entities": [
+        61,
+        62,
+        49,
+        52,
+        95
+      ],
+      "members": [
+        {
+          "name": "纵梁",
+          "section": "H450×160×6×8",
+          "N_kN": 0.0,
+          "M_kNm": -123.68,
+          "util": 0.862
+        },
+        {
+          "name": "支架柱",
+          "section": "H400×220×6×10",
+          "N_kN": 169.94,
+          "M_kNm": -110.68,
+          "util": 0.97
+        },
+        {
+          "name": "支架横梁",
+          "section": "H350×160×6×8",
+          "N_kN": 10.61,
+          "M_kNm": -110.36,
+          "util": 0.973
+        },
+        {
+          "name": "纵向支撑",
+          "section": "φ219×6",
+          "N_kN": 43.99,
+          "M_kNm": 0.0,
+          "util": 0.89
+        }
+      ],
+      "reactions": [
+        {
+          "name": "墩1",
+          "Nmax_kN": 82.5,
+          "Hmax_kN": 0.0,
+          "Mmax_kNm": 0.0
+        },
+        {
+          "name": "墩2",
+          "Nmax_kN": 226.7,
+          "Hmax_kN": 0.0,
+          "Mmax_kNm": 0.0
+        },
+        {
+          "name": "墩3",
+          "Nmax_kN": 226.7,
+          "Hmax_kN": 0.0,
+          "Mmax_kNm": 0.0
+        },
+        {
+          "name": "墩4",
+          "Nmax_kN": 82.5,
+          "Hmax_kN": 0.0,
+          "Mmax_kNm": 0.0
+        }
+      ],
+      "loads": {
+        "Fek": 4.8869,
+        "alpha": 0.0428,
+        "T": 0.3816,
+        "V_long": 39.3427
+      },
+      "dxf": [
+        {
+          "file": "结施-01_栈桥平面布置图.dxf",
+          "entities": 81,
+          "bytes": 28240
+        },
+        {
+          "file": "结施-02_栈桥纵立面图.dxf",
+          "entities": 67,
+          "bytes": 26033
+        },
+        {
+          "file": "结施-03_支架横剖面.dxf",
+          "entities": 54,
+          "bytes": 24552
+        },
+        {
+          "file": "结施-04_支座节点图.dxf",
+          "entities": 119,
+          "bytes": 34707
+        },
+        {
+          "file": "结施-05_材料表及设计说明.dxf",
+          "entities": 95,
+          "bytes": 30445
+        }
+      ],
+      "drawing_pdf": 49234,
+      "report_pdf": 55897
+    }
+  ]
+}

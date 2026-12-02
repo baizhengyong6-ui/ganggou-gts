@@ -1,0 +1,107 @@
+{
+  "name": "输送机栈桥",
+  "module": "trestle",
+  "ok": true,
+  "warnings": [],
+  "equilibrium_error": -0.0,
+  "steel_t": 23.906,
+  "sheets": 5,
+  "sheet_entities": [
+    62,
+    62,
+    51,
+    52,
+    104
+  ],
+  "members": [
+    {
+      "name": "纵梁",
+      "section": "H950×180×8×8",
+      "N_kN": 0.0,
+      "M_kNm": -528.08,
+      "util": 0.87
+    },
+    {
+      "name": "支架柱",
+      "section": "H600×320×6×14",
+      "N_kN": 458.29,
+      "M_kNm": 400.35,
+      "util": 0.993
+    },
+    {
+      "name": "支架横梁",
+      "section": "H750×160×6×8",
+      "N_kN": 30.6,
+      "M_kNm": 402.16,
+      "util": 0.957
+    },
+    {
+      "name": "纵向支撑",
+      "section": "φ299×8",
+      "N_kN": 122.46,
+      "M_kNm": 0.0,
+      "util": 0.957
+    }
+  ],
+  "reactions": [
+    {
+      "name": "墩1",
+      "Nmax_kN": 234.7,
+      "Hmax_kN": 0.0,
+      "Mmax_kNm": 0.0
+    },
+    {
+      "name": "墩2",
+      "Nmax_kN": 645.4,
+      "Hmax_kN": 0.0,
+      "Mmax_kNm": 0.0
+    },
+    {
+      "name": "墩3",
+      "Nmax_kN": 645.4,
+      "Hmax_kN": 0.0,
+      "Mmax_kNm": 0.0
+    },
+    {
+      "name": "墩4",
+      "Nmax_kN": 234.7,
+      "Hmax_kN": 0.0,
+      "Mmax_kNm": 0.0
+    }
+  ],
+  "loads": {
+    "Fek": 23.6841,
+    "alpha": 0.0767,
+    "T": 0.4507,
+    "V_long": 99.4733
+  },
+  "dxf": [
+    {
+      "file": "结施-01_栈桥平面布置图.dxf",
+      "entities": 82,
+      "bytes": 28316
+    },
+    {
+      "file": "结施-02_栈桥纵立面图.dxf",
+      "entities": 67,
+      "bytes": 26147
+    },
+    {
+      "file": "结施-03_支架横剖面.dxf",
+      "entities": 56,
+      "bytes": 24758
+    },
+    {
+      "file": "结施-04_支座节点图.dxf",
+      "entities": 119,
+      "bytes": 34707
+    },
+    {
+      "file": "结施-05_材料表及设计说明.dxf",
+      "entities": 104,
+      "bytes": 31711
+    }
+  ],
+  "drawing_pdf": 49885,
+  "report_pdf": 56852
+}
