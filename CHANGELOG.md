@@ -1,5 +1,11 @@
 # 更新记录
 
+## 0.1.1
+
+- 修复 Windows 安装后双击打不开。嵌入式 Python 的 `python312._pth` 会忽略 `PYTHONPATH`，快捷方式执行的 `pythonw.exe -m ganggou` 找不到 `src\ganggou`，进程无窗口退出。
+- 启动改为 `launch.pyw`，并把 `..\src` 写入 `python312._pth`。启动失败时写 `startup-error.log` 并弹出对话框。
+- 安装包里的批处理改为 CRLF。界面启动时注册自带的文泉驿微米黑。
+
 ## 0.1.0
 
 - 第一版。包含钢结构厂房、多层钢框架、钢栈桥三个模块。

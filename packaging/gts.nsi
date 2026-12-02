@@ -4,8 +4,8 @@ SetCompressor /SOLID lzma
 SetCompressorDictSize 32
 !include "MUI2.nsh"
 
-Name "钢构图算 GTS 0.1.0"
-OutFile "..\release\钢构图算-GTS-0.1.0-win64-setup.exe"
+Name "钢构图算 GTS 0.1.1"
+OutFile "..\release\钢构图算-GTS-0.1.1-win64-setup.exe"
 InstallDir "$PROGRAMFILES64\GangGou"
 RequestExecutionLevel admin
 
