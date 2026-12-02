@@ -1,4 +1,4 @@
-# 钢构图算 GTS 0.1.0
+# 钢构图算 GTS 0.1.1
 
 面向中国结构工程师的钢结构厂房、多层钢框架和栈桥计算与施工图程序。界面、计算书、图名、图层和说明都使用简体中文。
 
@@ -7,7 +7,7 @@
 
 ## 从这个 GitHub 仓库使用
 
-- **Windows 安装包**：下载 <https://github.com/baizhengyong6-ui/ganggou-gts/releases/download/v0.1.0/-GTS-0.1.0-win64-setup.exe> （77,661,683 字节，SHA256 `ac3b9378ffc83adfb7293d3b64c36c649c9568a2353391b3f0a6cba67ae0934b`）。这是 `bash packaging/build_windows.sh` 打出的 NSIS 安装包。GitHub 资源名不能保留中文，所以下载文件名是 `-GTS-0.1.0-win64-setup.exe`，Release 上的标签仍是 `钢构图算-GTS-0.1.0-win64-setup.exe`。在 Windows 上运行该安装包。若提示缺少 `VCRUNTIME140.dll`，安装微软 Visual C++ 2015–2022 x64 运行库。
+- **Windows 安装包（0.1.1，可启动）**：下载 <https://github.com/baizhengyong6-ui/ganggou-gts/releases/download/v0.1.1/-GTS-0.1.1-win64-setup.exe> （77,663,372 字节，SHA256 `c72f7cd33ef9855551f7277b5f243ef0c958bff66fe620d5ce104acc6bb35f75`）。0.1.0 安装后双击没有窗口：嵌入式 Python 忽略了 `PYTHONPATH`，`pythonw.exe -m ganggou` 找不到程序就退出了。请改用 0.1.1。GitHub 资源名不能保留中文，下载文件名是 `-GTS-0.1.1-win64-setup.exe`，Release 标签是 `钢构图算-GTS-0.1.1-win64-setup.exe`。若提示缺少 `VCRUNTIME140.dll`，安装微软 Visual C++ 2015–2022 x64 运行库。
 - **Linux 目录包**：下载 <https://github.com/baizhengyong6-ui/ganggou-gts/releases/download/v0.1.0/-GTS-0.1.0-linux-x64.tar.gz> ，解压后运行 `ganggou/ganggou`。打包脚本是 `bash packaging/build_linux.sh`。同样因为资源名去掉了中文，下载文件名是 `-GTS-0.1.0-linux-x64.tar.gz`，标签是 `钢构图算-GTS-0.1.0-linux-x64.tar.gz`。
 - **从源码运行**：在仓库根目录执行 `bash run.sh`（Python 3.11 或 3.12）。
 - **示例图纸**：六个示例的 DXF 和 PDF 在 `release/self-check/`，说明见根目录 `自检报告.md`。
@@ -96,7 +96,7 @@ Q355B 的设计强度按 GB 50017-2017 表 4.4.1 里 Q345 的厚度分组采用�
 
 ## 打包
 
-版本号 0.1.0。
+版本号 0.1.1。Windows 安装包是 0.1.1；Linux 目录包仍是 0.1.0 那一版。
 
 ### Linux
 
@@ -116,7 +116,7 @@ bash packaging/build_linux.sh
 bash packaging/build_windows.sh
 ```
 
-产物：`release/钢构图算-GTS-0.1.0-win64-setup.exe`。
+产物：`release/钢构图算-GTS-0.1.1-win64-setup.exe`。
 
 也可以把 `release/win-stage/app` 打成 zip，在 Windows 上解压后双击 `启动钢构图算.bat`。若提示缺少 `VCRUNTIME140.dll`，安装微软 Visual C++ 2015–2022 x64 运行库。
 
@@ -153,10 +153,10 @@ git push origin v0.1.0
    - 不需要上传 `release/self-check/`，那些 DXF 和 PDF 已经在仓库里。
 5. 发行说明可以粘贴 `CHANGELOG.md` 里 0.1.0 一节。
 
-仓库：https://github.com/baizhengyong6-ui/ganggou-gts 。标签 `v0.1.0` 已发布，并附有 Windows 安装包和 Linux 目录包：
+仓库：https://github.com/baizhengyong6-ui/ganggou-gts 。
 
-- Windows：https://github.com/baizhengyong6-ui/ganggou-gts/releases/download/v0.1.0/-GTS-0.1.0-win64-setup.exe
-- Linux：https://github.com/baizhengyong6-ui/ganggou-gts/releases/download/v0.1.0/-GTS-0.1.0-linux-x64.tar.gz
+- Windows 0.1.1：https://github.com/baizhengyong6-ui/ganggou-gts/releases/download/v0.1.1/-GTS-0.1.1-win64-setup.exe
+- Linux 0.1.0：https://github.com/baizhengyong6-ui/ganggou-gts/releases/download/v0.1.0/-GTS-0.1.0-linux-x64.tar.gz
 
 ## 还没做到的事
 

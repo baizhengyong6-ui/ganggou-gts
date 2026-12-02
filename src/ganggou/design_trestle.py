@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import math
 
-from . import loads
+from . import __version__, loads
 from .checks import member_check
 from .fem import Member, Model, Node, sample_forces, solve, superpose
 from .materials import E_MPA, design_strength, fy_nominal, grade_note, shear_strength
@@ -466,7 +466,7 @@ def _pick(catalog, samples, grade, min_Ix, lam_limit):
 
 
 def _report(p, spans, width, H, assumptions, members, pack, g0, total_kg, length, warnings, walk):
-    lines = [f"# {p['name']} 结构计算书", "程序：钢构图算 GTS 0.1.0。正式交付前应由注册结构工程师审核。", "## 1 设计依据"]
+    lines = [f"# {p['name']} 结构计算书", f"程序：钢构图算 GTS {__version__}。正式交付前应由注册结构工程师审核。", "## 1 设计依据"]
     lines += [
         "GB 55001-2021《工程结构通用规范》",
         "GB/T 50011-2010《建筑抗震设计标准》（2024 年版）",

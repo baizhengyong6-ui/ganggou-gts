@@ -116,7 +116,7 @@ def run_self_check(out_dir: Path | None = None) -> int:
 
 def _markdown(rows, failures) -> str:
     lines = [
-        "# 钢构图算 GTS 0.1.0 自检报告",
+        f"# 钢构图算 GTS {__version__} 自检报告",
         "",
         "本报告由 `python -m ganggou.cli self-check` 根据真实计算和导出文件生成，不是手写的通过结论。",
         "",

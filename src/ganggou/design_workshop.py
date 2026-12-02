@@ -9,7 +9,7 @@ from __future__ import annotations
 import math
 from dataclasses import dataclass
 
-from . import loads
+from . import __version__, loads
 from .checks import bolt_capacity_friction, member_check
 from .fem import Member, Model, Node, SingularError, peak_forces, sample_forces, solve, superpose
 from .materials import E_MPA, design_strength, fy_nominal, grade_note, shear_strength, weld_strength
@@ -1618,7 +1618,7 @@ def _fmt(v, nd=2):
 def _report(p, spans, assumptions, info, members, drift, rafter_def, reactions, joints, brace_pack, purlin_extra, girt_extra, wind_pack, crane_pack, alpha, mu_r, mus_roof, trib, g0, total_kg, area, warnings, length, width, H):
     lines = []
     lines.append(f"# {p['name']} 结构计算书")
-    lines.append("程序：钢构图算 GTS 0.1.0。本计算书供方案和施工图初设使用，正式交付前应由注册结构工程师审核。")
+    lines.append(f"程序：钢构图算 GTS {__version__}。本计算书供方案和施工图初设使用，正式交付前应由注册结构工程师审核。")
     lines.append("## 1 设计依据")
     lines.append("GB 55001-2021《工程结构通用规范》")
     lines.append("GB/T 50011-2010《建筑抗震设计标准》（2024 年版）")

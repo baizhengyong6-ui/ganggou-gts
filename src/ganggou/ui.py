@@ -5,7 +5,7 @@ from __future__ import annotations
 from pathlib import Path
 
 from PySide6.QtCore import QPoint, Qt
-from PySide6.QtGui import QAction, QColor, QFont, QPainter, QPen, QBrush, QPolygonF
+from PySide6.QtGui import QAction, QColor, QFont, QFontDatabase, QPainter, QPen, QBrush, QPolygonF
 from PySide6.QtWidgets import (
     QApplication,
     QCheckBox,
@@ -1074,6 +1074,10 @@ def main():
     import sys
 
     app = QApplication(sys.argv)
+    # 安装包自带字体。Windows 上通常没有文泉驿，不注册时界面会退回无中文的默认字体。
+    font_file = Path(__file__).resolve().parent / "resources" / "fonts" / "wqy-microhei.ttc"
+    if font_file.is_file():
+        QFontDatabase.addApplicationFont(str(font_file))
     app.setFont(QFont("WenQuanYi Micro Hei", 10))
     app.setStyleSheet(APP_QSS)
     win = MainWindow()
